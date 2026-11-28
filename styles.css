@@ -1,0 +1,108 @@
+* {
+    font-family: "Roboto", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(./desenhos-espaco-grafite-still-ab23293f181f946d3e17628073829827-1024-1024.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+   
+    width: 1,440PX;
+    height: 848PX;
+ 
+}
+
+.image_main {
+    width: 595.18px;
+    height: 500px;
+    display: inline-block;
+    margin-top: 106px;
+    margin-left: 121px;
+
+}
+
+header {
+    font-weight: 400px;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0.88px;
+    align-content: center;
+    margin: 24px 0px 120px 126px;
+    word-spacing: 32px;
+    cursor: pointer;
+    color: #17233d;
+}
+
+.btnsingup {
+    width: 124px;
+    height: 51px;
+    top: 32px;
+    left: 420px;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+    box-sizing: border-box;
+    cursor: pointer;
+    background-color: #4cb538;
+    border-radius: 6px;
+}
+
+.btnsingup span {
+    width: 67px;
+    height: 24px;
+    justify-content: center;
+    align-items: center;
+    letter-spacing: 1px;
+    font-size: 16px;
+    font-weight: 500px;
+    line-height: 100%;
+    color: #ffffff;
+    border: 1px #6fbf44;
+}
+
+section {
+    display: inline-block;
+    margin-left: 46px;
+}
+
+h1 {
+    width: 582px;
+    height: 164px;
+    margin-top: 142px;
+    margin-left: 60px;
+    font-weight: 700px;
+    font-size: 62px;
+    line-height: 82px;
+    letter-spacing: 0.6px;
+    color: #161a49;
+}
+
+p {
+    width: 582px;
+    height: 99px;
+    font-weight: 700px;
+    font-size: 18px;
+    line-height: 33px;
+    letter-spacing: 0.5px;
+    margin-top: 40px;
+    margin-left: 60px;
+    color: #4b505a
+}
+.learn_more {
+    width: 112px;
+    height: 27px;
+    margin-top: 30px;
+    margin-left: 60px;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500px;
+    font-size: 18px;
+    letter-spacing: 1px;
+    line-height: 100%;
+    color: #1f5303;
+    cursor: pointer;
+}
